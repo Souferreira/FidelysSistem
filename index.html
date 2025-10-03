@@ -1,0 +1,87 @@
+<!-- Declaração do tipo de documento HTML -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <!-- Configuração de codificação de caracteres e responsividade -->
+  <meta charset="UTF-8" /> <!-- Define a codificação de caracteres como UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Torna o site responsivo -->
+  <title>Fidelys</title> <!-- Título da página -->
+
+  <!-- Importação de estilos CSS -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" /> <!-- Estilo do Bootstrap -->
+  <link href="css/main.css" rel="stylesheet"> <!-- Estilo personalizado -->
+
+  <!-- Importação de script JavaScript -->
+  <script src="js/bootstrap.min.js"></script> <!-- Script do Bootstrap -->
+  <!-- Script Jquery-->
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <!-- Importação de estilo adicional comentado -->
+  <!-- <link href=" css/login.css" rel="stylesheet"> -->
+
+</head>
+
+
+<body>
+  <!-- Container principal com alinhamento central -->
+  <div class="container-fluid d-flex justify-content-center align-items-center">
+    <!-- Container interno para o formulário -->
+    <div class="container text-center row justify-content-center align-items-center">
+      <!-- Formulário de login -->
+      <form id="form-login" action="#" method="POST" class="p-4">
+        <!-- Seção de entrada de e-mail e senha -->
+        <div class="container-sm p-4 shadow rounded-4 bg-white">
+          <div id="erro-login"></div>
+          <!-- Campo de e-mail e senha -->
+          <div class="form-control-sm">
+            <!-- Logo da igreja -->
+            <img src="images/logo_da_igreja.png" alt="Logo da Igreja" class="img-sm mb-3" style="max-width: 120px" />
+            <!-- Títulos e mensagem de boas-vindas -->
+            <h2 id="nomeDemo" class="text-primary mb-3">Fidelys</h2>
+            <h4 class="text-secondary mb-3">Seja bem-vindo ao Fidelys!</h4>
+            <p class="text-dark">
+              Por favor, insira o seu e-mail e senha para acessar o sistema.
+            </p>
+            <hr class="border  opacity-75" />
+
+            <!-- Campo de e-mail -->
+            <input id="email-login" type="email" class="form-control mb-3" placeholder="E-mail" required />
+            <!-- Campo de senha -->
+            <input id="password-login" type="password" id="inputPassword6" class="form-control mb-3" aria-describedby="passwordHelpInline" placeholder="Senha" required />
+
+            <!-- Opções de lembrar senha e link para recuperação -->
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <!-- Checkbox para lembrar senha -->
+              <div class="form-check">
+                <input type="checkbox" class="form-check-input" id="rememberMe" checked />
+                <label class="form-check-label" for="rememberMe">Remember me</label>
+              </div>
+              <!-- Link para recuperação de senha -->
+              <a href="forgot_password.html" class="text-primary">Esqueceu a senha?</a>
+            </div>
+            <!-- Botões de ação -->
+            <div class="d-grid gap-2 p-4">
+              <!-- Botão de envio -->
+              <button type="submit" class="btn btn-primary btn-lg"> Login</button>
+              <!-- Linha divisória -->
+              <hr class="border  opacity-75" />
+
+              <b> Ainda não é cadastrado?</b>
+              <a href="register.html" class="btn btn-link">Cadastre-se</a>
+            </div>
+          </div>
+        </div>
+        <footer>
+          <p>&copy; 2025 Fidelys - Todos os direitos reservados.</p>
+        </footer>
+      </form>
+      <!-- Rodapé do formulário -->
+
+    </div>
+</body>
+
+
+
+<script src="js/index-login.js"></script>
+
+</html>

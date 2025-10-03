@@ -1,0 +1,133 @@
+<!-- Declaração do tipo de documento HTML -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <!-- Configuração de codificação de caracteres e responsividade -->
+  <meta charset="UTF-8" /> <!-- Define a codificação de caracteres como UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Torna o site responsivo -->
+  <title>Fidelys</title> <!-- Título da página -->
+
+  <!-- Importação de estilos CSS -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" /> <!-- Estilo do Bootstrap -->
+  <link href="css/main.css" rel="stylesheet"> <!-- Estilo personalizado -->
+
+  <!-- Importação de script JavaScript -->
+  <script src="js/bootstrap.min.js"></script> <!-- Script do Bootstrap -->
+  <!-- Script Jquery-->
+  <script src="js/jquery-3.7.1.min.js"></script>
+  <!-- Importação de estilo adicional comentado -->
+  <!-- <link href=" css/login.css" rel="stylesheet"> -->
+
+</head>
+
+
+<body>
+
+  <div class="container-fluid ">
+    <div class="row">
+      <!-- Menu lateral -->
+      <nav class="col-md-2 d-none d-md-block bg-dark sidebar vh-100">
+        <div class="position-sticky pt-3 text-white">
+          <h4 class="px-3 py-3">Meu Dashboard</h4>
+          <ul class="nav flex-column py-3">
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">
+                <i class="bi bi-speedometer2"></i> Painel
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">
+                <i class="bi bi-bar-chart"></i> Relatórios
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="#">
+                <i class="bi bi-gear"></i> Configurações
+              </a>
+            </li>
+            <div class="bottom-0 end-0 m-3">
+              <button class="btn btn-primary"> <a href="/index.html">Sair</a></button>
+            </div>
+          </ul>
+
+        </div>
+      </nav>
+
+      <!-- Conteúdo principal -->
+      <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
+        <div
+          class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+          <h1 class="h2">Painel de Controle Igreja Viva</h1>
+        </div>
+
+        <!-- Cards de estatísticas -->
+        <div class="row">
+          <div class="col-md-3">
+            <div class="card text-bg-primary mb-3">
+              <div class="card-body">
+                <h5 class="card-title">Membros</h5>
+                <p class="card-text fs-3">1.250</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div class="card text-bg-warning mb-3">
+              <div class="card-body">
+                <h5 class="card-title">Visitantes</h5>
+                <p class="card-text fs-3">320</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-3">
+            <div class="card text-bg-danger mb-3">
+              <div class="card-body">
+                <h5 class="card-title">Sumidos</h5>
+                <p class="card-text fs-3">18</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tabela -->
+        <h2>Últimos Registros</h2>
+        <div class="table-responsive">
+          <table class="table table-striped table-sm">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Nome</th>
+                <th>Status</th>
+                <th>Data</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Ana Silva</td>
+                <td>Ativo</td>
+                <td>26/09/2025</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Carlos Souza</td>
+                <td>Inativo</td>
+                <td>25/09/2025</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+      </main>
+    </div>
+  </div>
+
+  </div>
+</body>
+
+
+
+<script src="js/index-login.js"></script>
+
+</html>

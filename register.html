@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fidelys</title> <!-- Título da página -->
+
+  <!-- Importação de estilos CSS -->
+  <link rel="stylesheet" href="css/bootstrap.min.css" /> <!-- Estilo do Bootstrap -->
+  <link href="css/main.css" rel="stylesheet""> 
+    <script src=" js/bootstrap.min.js">
+    </script>
+  <!-- Script Jquery-->
+  <script src="js/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+  <div class="container-fluid d-flex justify-content-center align-items-center">
+    <!-- Container interno para o formulário -->
+    <div class="container text-center row justify-content-center align-items-center">
+      <!-- Formulário de login -->
+      <form action="#" method="POST" class="p-4">
+        <!-- Seção de entrada de e-mail e senha -->
+        <div class="container-sm p-4 shadow rounded-4 bg-white">
+
+          <!-- Campo de e-mail e senha -->
+          <div class="form-control-sm">
+            <img src="images/logo_da_igreja.png" alt="Logo da Igreja" class="img-sm mb-3" style="max-width: 120px" />
+            <h2 class="mb-4">Cadastro</h2>
+            <div class="mb-3">
+              <label for="nome" class="form-label">Nome Completo</label>
+              <input type="text" id="nome" name="nome" class="form-control" required />
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">E-mail</label>
+              <input type="email" id="email" name="email" class="form-control" required />
+            </div>
+            <div class="mb-3">
+              <label for="senha" class="form-label">Senha</label>
+              <input type="password" id="senha" name="senha" class="form-control" required />
+            </div>
+            <div class="mb-3">
+              <label for="confirmarSenha" class="form-label">Confirmar Senha</label>
+              <input type="password" id="confirmarSenha" name="confirmarSenha" class="form-control" required />
+            </div>
+            <button type="submit" class="btn btn-primary w-100 mb-3">Cadastrar</button>
+
+            <a href="index.html" class="btn btn-secondary w-100">Cancelar</a>
+
+      </form>
+    </div>
+  </div>
+  <footer class="text-center p-3 mt-5  bg-light rounded-4 shadow">
+    <p>&copy; 2025 Fidelys - Todos os direitos reservados.</p>
+  </footer>
+  <script src="js/bootstrap.min.js"></script>
+</body>
+
+</html>
+</div>
